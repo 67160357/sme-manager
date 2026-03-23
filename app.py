@@ -23,10 +23,72 @@ SETTINGS_FILE = "data/settings.json"
 # ─── CSS ──────────────────────────────────────────────────
 st.markdown("""
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Sarabun:wght@400;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Sarabun:wght@400;500;600;700;800&family=Prompt:wght@600;700&display=swap');
 
-html, body, [class*="css"] { font-family: 'Sarabun', sans-serif; }
+/* ── Force Sarabun across ALL Streamlit elements ── */
+html, body,
+[class*="st-"], [class*="css"],
+.stApp, .stMarkdown, .stText,
+p, span, div, label, input, select, textarea, button,
+h1, h2, h3, h4, h5, h6,
+.stRadio label, .stSelectbox label,
+.stNumberInput label, .stTextInput label,
+[data-testid="stSidebar"] *,
+[data-testid="stHeader"] *,
+[data-baseweb="select"] *,
+[data-baseweb="input"] * {
+    font-family: 'Sarabun', 'Prompt', Tahoma, sans-serif !important;
+    font-size: 15px;
+    line-height: 1.7;
+}
 
+/* Headings */
+h1, .stTitle  { font-family: 'Prompt', 'Sarabun', sans-serif !important; font-size: 1.9rem !important; font-weight: 700 !important; color: #1a1a2e !important; }
+h2            { font-family: 'Prompt', 'Sarabun', sans-serif !important; font-size: 1.4rem !important; font-weight: 700 !important; color: #1a1a2e !important; }
+h3            { font-family: 'Prompt', 'Sarabun', sans-serif !important; font-size: 1.15rem !important; font-weight: 600 !important; color: #1a1a2e !important; }
+
+/* Sidebar */
+[data-testid="stSidebar"] {
+    background: #1a1a2e !important;
+}
+[data-testid="stSidebar"] * {
+    color: #eee !important;
+    font-family: 'Sarabun', sans-serif !important;
+    font-size: 15px !important;
+}
+[data-testid="stSidebar"] .stRadio label {
+    font-size: 15px !important;
+    font-weight: 600 !important;
+    color: #f5c842 !important;
+}
+
+/* Metric widget */
+[data-testid="stMetricLabel"]  { font-size: 14px !important; font-weight: 600 !important; color: #555 !important; font-family: 'Sarabun', sans-serif !important; }
+[data-testid="stMetricValue"]  { font-size: 1.8rem !important; font-weight: 800 !important; font-family: 'Prompt', sans-serif !important; }
+[data-testid="stMetricDelta"]  { font-size: 13px !important; font-family: 'Sarabun', sans-serif !important; }
+
+/* Buttons */
+.stButton > button {
+    font-family: 'Sarabun', sans-serif !important;
+    font-size: 15px !important;
+    font-weight: 700 !important;
+    border-radius: 8px !important;
+}
+
+/* Dataframe */
+[data-testid="stDataFrame"] * { font-family: 'Sarabun', sans-serif !important; font-size: 14px !important; }
+
+/* Form labels */
+.stTextInput label, .stNumberInput label,
+.stSelectbox label, .stDateInput label,
+.stSlider label, .stFileUploader label {
+    font-size: 14px !important;
+    font-weight: 600 !important;
+    color: #333 !important;
+    font-family: 'Sarabun', sans-serif !important;
+}
+
+/* Custom cards */
 .metric-card {
     background: white;
     border-radius: 12px;
@@ -35,8 +97,8 @@ html, body, [class*="css"] { font-family: 'Sarabun', sans-serif; }
     box-shadow: 0 2px 8px rgba(0,0,0,0.08);
     border-top: 4px solid #f5c842;
 }
-.metric-val  { font-size: 1.8rem; font-weight: 700; margin: 4px 0; }
-.metric-lbl  { font-size: 0.78rem; color: #888; font-weight: 600; text-transform: uppercase; letter-spacing: .5px; }
+.metric-val { font-size: 1.8rem; font-weight: 800; margin: 4px 0; font-family: 'Prompt', sans-serif; }
+.metric-lbl { font-size: 0.8rem; color: #666; font-weight: 700; text-transform: uppercase; letter-spacing: .5px; font-family: 'Sarabun', sans-serif; }
 
 .theory-box {
     background: #1a1a2e;
@@ -45,17 +107,16 @@ html, body, [class*="css"] { font-family: 'Sarabun', sans-serif; }
     color: #fff;
     margin-bottom: 20px;
 }
-.theory-box h3 { color: #f5c842; margin: 0 0 8px; }
-.theory-box code { background: #ffffff20; padding: 2px 8px; border-radius: 4px; color: #f5c842; font-size: 1rem; }
+.theory-box h3 { color: #f5c842 !important; margin: 0 0 8px; font-family: 'Prompt', sans-serif !important; font-size: 1.1rem !important; }
+.theory-box p  { color: #ccc !important; font-size: 15px !important; font-family: 'Sarabun', sans-serif !important; line-height: 1.8 !important; }
+.theory-box code { background: #ffffff20; padding: 3px 10px; border-radius: 5px; color: #f5c842; font-size: 0.95rem; font-family: monospace !important; }
 
-.iter-table th { background: #1a1a2e; color: #f5c842; text-align: right; padding: 8px 12px; }
-.iter-table td { text-align: right; padding: 7px 12px; border-bottom: 1px solid #f0f0f0; font-family: monospace; }
-.converged  { background: #f0fdf4; }
-.success-box { background:#f0fdf4; border-radius:8px; padding:12px 16px; color:#16a34a; font-weight:600; margin-top:12px; }
-.warning-box { background:#fff7ed; border-radius:8px; padding:12px 16px; color:#c2410c; font-weight:600; margin-top:12px; }
+.success-box { background:#f0fdf4; border-radius:8px; padding:14px 18px; color:#16a34a !important; font-weight:700; margin-top:12px; font-family:'Sarabun',sans-serif !important; font-size:15px !important; }
+.warning-box { background:#fff7ed; border-radius:8px; padding:14px 18px; color:#c2410c !important; font-weight:700; margin-top:12px; font-family:'Sarabun',sans-serif !important; font-size:15px !important; }
 </style>
 """, unsafe_allow_html=True)
 
+# ─── DATA HELPERS ─────────────────────────────────────────
 os.makedirs("data", exist_ok=True)
 
 DEFAULT_SETTINGS = {
