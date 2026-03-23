@@ -1,0 +1,1578 @@
+[
+  {
+    "id": 1,
+    "date": "2025-01-02",
+    "type": "expense",
+    "category": "ต้นทุนสินค้า",
+    "amount": 10277.36,
+    "note": ""
+  },
+  {
+    "id": 2,
+    "date": "2025-01-02",
+    "type": "expense",
+    "category": "ต้นทุนสินค้า",
+    "amount": 8897.57,
+    "note": ""
+  },
+  {
+    "id": 3,
+    "date": "2025-01-06",
+    "type": "expense",
+    "category": "ค่าเช่า",
+    "amount": 8000.0,
+    "note": ""
+  },
+  {
+    "id": 4,
+    "date": "2025-01-10",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 1263.52,
+    "note": "จ่ายบิล"
+  },
+  {
+    "id": 5,
+    "date": "2025-01-12",
+    "type": "expense",
+    "category": "ค่าแรง",
+    "amount": 19411.7,
+    "note": ""
+  },
+  {
+    "id": 6,
+    "date": "2025-01-20",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 6628.52,
+    "note": ""
+  },
+  {
+    "id": 7,
+    "date": "2025-01-28",
+    "type": "expense",
+    "category": "ค่าสาธารณูปโภค",
+    "amount": 2505.35,
+    "note": ""
+  },
+  {
+    "id": 8,
+    "date": "2025-02-02",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 1424.41,
+    "note": "จ่ายบิล"
+  },
+  {
+    "id": 9,
+    "date": "2025-02-08",
+    "type": "expense",
+    "category": "ค่าเช่า",
+    "amount": 8000.0,
+    "note": ""
+  },
+  {
+    "id": 10,
+    "date": "2025-02-11",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 833.07,
+    "note": ""
+  },
+  {
+    "id": 11,
+    "date": "2025-02-11",
+    "type": "expense",
+    "category": "ต้นทุนสินค้า",
+    "amount": 12021.87,
+    "note": "ลูกค้า VIP"
+  },
+  {
+    "id": 12,
+    "date": "2025-02-14",
+    "type": "expense",
+    "category": "ค่าสาธารณูปโภค",
+    "amount": 2786.2,
+    "note": ""
+  },
+  {
+    "id": 13,
+    "date": "2025-02-18",
+    "type": "expense",
+    "category": "ค่าแรง",
+    "amount": 2311.0,
+    "note": ""
+  },
+  {
+    "id": 14,
+    "date": "2025-02-18",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 509.35,
+    "note": ""
+  },
+  {
+    "id": 15,
+    "date": "2025-02-20",
+    "type": "expense",
+    "category": "ค่าแรง",
+    "amount": 10837.04,
+    "note": "จ่ายบิล"
+  },
+  {
+    "id": 16,
+    "date": "2025-02-28",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 3703.7,
+    "note": ""
+  },
+  {
+    "id": 17,
+    "date": "2025-03-01",
+    "type": "expense",
+    "category": "อื่นๆ",
+    "amount": 1413.07,
+    "note": ""
+  },
+  {
+    "id": 18,
+    "date": "2025-03-03",
+    "type": "expense",
+    "category": "ต้นทุนสินค้า",
+    "amount": 9476.48,
+    "note": ""
+  },
+  {
+    "id": 19,
+    "date": "2025-03-03",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 2173.82,
+    "note": "จ่ายบิล"
+  },
+  {
+    "id": 20,
+    "date": "2025-03-03",
+    "type": "expense",
+    "category": "ค่าแรง",
+    "amount": 9107.6,
+    "note": ""
+  },
+  {
+    "id": 21,
+    "date": "2025-03-05",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 4170.19,
+    "note": "ลูกค้า VIP"
+  },
+  {
+    "id": 22,
+    "date": "2025-03-10",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 3768.71,
+    "note": "ลูกค้า VIP"
+  },
+  {
+    "id": 23,
+    "date": "2025-03-10",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 3877.93,
+    "note": "ซื้อของเข้าร้าน"
+  },
+  {
+    "id": 24,
+    "date": "2025-03-13",
+    "type": "expense",
+    "category": "อื่นๆ",
+    "amount": 374.91,
+    "note": ""
+  },
+  {
+    "id": 25,
+    "date": "2025-03-15",
+    "type": "expense",
+    "category": "การตลาด",
+    "amount": 3475.84,
+    "note": "เคลียร์ยอด"
+  },
+  {
+    "id": 26,
+    "date": "2025-03-17",
+    "type": "expense",
+    "category": "ต้นทุนสินค้า",
+    "amount": 12159.68,
+    "note": ""
+  },
+  {
+    "id": 27,
+    "date": "2025-03-19",
+    "type": "expense",
+    "category": "การตลาด",
+    "amount": 1671.99,
+    "note": ""
+  },
+  {
+    "id": 28,
+    "date": "2025-03-20",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 12341.0,
+    "note": ""
+  },
+  {
+    "id": 29,
+    "date": "2025-03-21",
+    "type": "expense",
+    "category": "อื่นๆ",
+    "amount": 1283.29,
+    "note": "จ่ายบิล"
+  },
+  {
+    "id": 30,
+    "date": "2025-03-26",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 1945.48,
+    "note": ""
+  },
+  {
+    "id": 31,
+    "date": "2025-04-02",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 3195.02,
+    "note": "จ่ายบิล"
+  },
+  {
+    "id": 32,
+    "date": "2025-04-02",
+    "type": "expense",
+    "category": "ค่าแรง",
+    "amount": 8618.21,
+    "note": "เคลียร์ยอด"
+  },
+  {
+    "id": 33,
+    "date": "2025-04-13",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 6418.81,
+    "note": ""
+  },
+  {
+    "id": 34,
+    "date": "2025-04-17",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 7320.18,
+    "note": ""
+  },
+  {
+    "id": 35,
+    "date": "2025-04-18",
+    "type": "expense",
+    "category": "ค่าแรง",
+    "amount": 3245.0,
+    "note": ""
+  },
+  {
+    "id": 36,
+    "date": "2025-04-19",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 642.13,
+    "note": ""
+  },
+  {
+    "id": 37,
+    "date": "2025-04-22",
+    "type": "expense",
+    "category": "ต้นทุนสินค้า",
+    "amount": 3447.28,
+    "note": ""
+  },
+  {
+    "id": 38,
+    "date": "2025-05-04",
+    "type": "income",
+    "category": "ค่าบริการ",
+    "amount": 2034.08,
+    "note": "ลูกค้า VIP"
+  },
+  {
+    "id": 39,
+    "date": "2025-05-09",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 1239.38,
+    "note": "ซื้อของเข้าร้าน"
+  },
+  {
+    "id": 40,
+    "date": "2025-05-09",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 2015.27,
+    "note": "เคลียร์ยอด"
+  },
+  {
+    "id": 41,
+    "date": "2025-05-10",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 7162.87,
+    "note": ""
+  },
+  {
+    "id": 42,
+    "date": "2025-05-13",
+    "type": "expense",
+    "category": "ต้นทุนสินค้า",
+    "amount": 6457.73,
+    "note": ""
+  },
+  {
+    "id": 43,
+    "date": "2025-05-15",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 2981.41,
+    "note": ""
+  },
+  {
+    "id": 44,
+    "date": "2025-05-15",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 6042.03,
+    "note": ""
+  },
+  {
+    "id": 45,
+    "date": "2025-05-16",
+    "type": "expense",
+    "category": "อื่นๆ",
+    "amount": 1415.81,
+    "note": ""
+  },
+  {
+    "id": 46,
+    "date": "2025-05-20",
+    "type": "expense",
+    "category": "ต้นทุนสินค้า",
+    "amount": 1300.0,
+    "note": ""
+  },
+  {
+    "id": 47,
+    "date": "2025-05-20",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 2337.04,
+    "note": ""
+  },
+  {
+    "id": 48,
+    "date": "2025-05-20",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 3182.25,
+    "note": ""
+  },
+  {
+    "id": 49,
+    "date": "2025-06-02",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 845.24,
+    "note": ""
+  },
+  {
+    "id": 50,
+    "date": "2025-06-02",
+    "type": "expense",
+    "category": "ค่าแรง",
+    "amount": 16284.24,
+    "note": ""
+  },
+  {
+    "id": 51,
+    "date": "2025-06-04",
+    "type": "expense",
+    "category": "ต้นทุนสินค้า",
+    "amount": 9768.99,
+    "note": ""
+  },
+  {
+    "id": 52,
+    "date": "2025-06-05",
+    "type": "expense",
+    "category": "ต้นทุนสินค้า",
+    "amount": 4081.7,
+    "note": "ลูกค้า VIP"
+  },
+  {
+    "id": 53,
+    "date": "2025-06-05",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 4408.76,
+    "note": ""
+  },
+  {
+    "id": 54,
+    "date": "2025-06-05",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 835.74,
+    "note": ""
+  },
+  {
+    "id": 55,
+    "date": "2025-06-09",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 7363.12,
+    "note": ""
+  },
+  {
+    "id": 56,
+    "date": "2025-06-09",
+    "type": "expense",
+    "category": "ค่าแรง",
+    "amount": 10229.53,
+    "note": ""
+  },
+  {
+    "id": 57,
+    "date": "2025-06-11",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 7309.65,
+    "note": ""
+  },
+  {
+    "id": 58,
+    "date": "2025-06-14",
+    "type": "expense",
+    "category": "ต้นทุนสินค้า",
+    "amount": 13155.88,
+    "note": ""
+  },
+  {
+    "id": 59,
+    "date": "2025-06-20",
+    "type": "income",
+    "category": "ค่าบริการ",
+    "amount": 368.57,
+    "note": "เคลียร์ยอด"
+  },
+  {
+    "id": 60,
+    "date": "2025-06-20",
+    "type": "expense",
+    "category": "ค่าสาธารณูปโภค",
+    "amount": 2738.46,
+    "note": ""
+  },
+  {
+    "id": 61,
+    "date": "2025-06-24",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 4541.12,
+    "note": ""
+  },
+  {
+    "id": 62,
+    "date": "2025-06-24",
+    "type": "income",
+    "category": "ค่าบริการ",
+    "amount": 1899.0,
+    "note": ""
+  },
+  {
+    "id": 63,
+    "date": "2025-06-24",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 4433.8,
+    "note": ""
+  },
+  {
+    "id": 64,
+    "date": "2025-06-28",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 6740.1,
+    "note": ""
+  },
+  {
+    "id": 65,
+    "date": "2025-06-29",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 6361.02,
+    "note": ""
+  },
+  {
+    "id": 66,
+    "date": "2025-07-07",
+    "type": "expense",
+    "category": "อื่นๆ",
+    "amount": 851.0,
+    "note": ""
+  },
+  {
+    "id": 67,
+    "date": "2025-07-17",
+    "type": "expense",
+    "category": "ค่าแรง",
+    "amount": 12795.1,
+    "note": ""
+  },
+  {
+    "id": 68,
+    "date": "2025-07-22",
+    "type": "expense",
+    "category": "ต้นทุนสินค้า",
+    "amount": 12300.0,
+    "note": ""
+  },
+  {
+    "id": 69,
+    "date": "2025-07-22",
+    "type": "expense",
+    "category": "ค่าเช่า",
+    "amount": 8000.0,
+    "note": ""
+  },
+  {
+    "id": 70,
+    "date": "2025-07-23",
+    "type": "expense",
+    "category": "ต้นทุนสินค้า",
+    "amount": 10492.01,
+    "note": "ลูกค้า VIP"
+  },
+  {
+    "id": 71,
+    "date": "2025-07-26",
+    "type": "expense",
+    "category": "ต้นทุนสินค้า",
+    "amount": 6452.12,
+    "note": ""
+  },
+  {
+    "id": 72,
+    "date": "2025-07-28",
+    "type": "expense",
+    "category": "ค่าแรง",
+    "amount": 6885.47,
+    "note": ""
+  },
+  {
+    "id": 73,
+    "date": "2025-07-31",
+    "type": "income",
+    "category": "รายได้อื่นๆ",
+    "amount": 4044.9,
+    "note": ""
+  },
+  {
+    "id": 74,
+    "date": "2025-08-02",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 745.25,
+    "note": "จ่ายบิล"
+  },
+  {
+    "id": 75,
+    "date": "2025-08-04",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 3861.83,
+    "note": ""
+  },
+  {
+    "id": 76,
+    "date": "2025-08-06",
+    "type": "expense",
+    "category": "ค่าแรง",
+    "amount": 16170.3,
+    "note": "จ่ายบิล"
+  },
+  {
+    "id": 77,
+    "date": "2025-08-06",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 7229.34,
+    "note": "โปรโมชั่น"
+  },
+  {
+    "id": 78,
+    "date": "2025-08-09",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 2503.03,
+    "note": ""
+  },
+  {
+    "id": 79,
+    "date": "2025-08-11",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 5235.92,
+    "note": ""
+  },
+  {
+    "id": 80,
+    "date": "2025-08-12",
+    "type": "expense",
+    "category": "ค่าแรง",
+    "amount": 11331.63,
+    "note": ""
+  },
+  {
+    "id": 81,
+    "date": "2025-08-14",
+    "type": "expense",
+    "category": "ค่าแรง",
+    "amount": 11856.6,
+    "note": "ซื้อของเข้าร้าน"
+  },
+  {
+    "id": 82,
+    "date": "2025-08-17",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 4703.58,
+    "note": ""
+  },
+  {
+    "id": 83,
+    "date": "2025-08-20",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 3396.63,
+    "note": "โปรโมชั่น"
+  },
+  {
+    "id": 84,
+    "date": "2025-08-23",
+    "type": "income",
+    "category": "ค่าบริการ",
+    "amount": 1400.27,
+    "note": ""
+  },
+  {
+    "id": 85,
+    "date": "2025-08-23",
+    "type": "expense",
+    "category": "การตลาด",
+    "amount": 2299.03,
+    "note": ""
+  },
+  {
+    "id": 86,
+    "date": "2025-08-26",
+    "type": "expense",
+    "category": "ค่าแรง",
+    "amount": 18527.1,
+    "note": "ลูกค้า VIP"
+  },
+  {
+    "id": 87,
+    "date": "2025-08-29",
+    "type": "income",
+    "category": "รายได้อื่นๆ",
+    "amount": 4821.07,
+    "note": ""
+  },
+  {
+    "id": 88,
+    "date": "2025-08-30",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 3663.27,
+    "note": ""
+  },
+  {
+    "id": 89,
+    "date": "2025-09-01",
+    "type": "income",
+    "category": "ค่าบริการ",
+    "amount": 2842.94,
+    "note": ""
+  },
+  {
+    "id": 90,
+    "date": "2025-09-05",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 5877.23,
+    "note": ""
+  },
+  {
+    "id": 91,
+    "date": "2025-09-05",
+    "type": "expense",
+    "category": "ต้นทุนสินค้า",
+    "amount": 5637.64,
+    "note": ""
+  },
+  {
+    "id": 92,
+    "date": "2025-09-13",
+    "type": "expense",
+    "category": "ต้นทุนสินค้า",
+    "amount": 1487.36,
+    "note": "ลูกค้า VIP"
+  },
+  {
+    "id": 93,
+    "date": "2025-09-23",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 2138.54,
+    "note": ""
+  },
+  {
+    "id": 94,
+    "date": "2025-09-28",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 687.49,
+    "note": ""
+  },
+  {
+    "id": 95,
+    "date": "2025-09-29",
+    "type": "expense",
+    "category": "ต้นทุนสินค้า",
+    "amount": 7675.38,
+    "note": ""
+  },
+  {
+    "id": 96,
+    "date": "2025-10-01",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 1138.47,
+    "note": ""
+  },
+  {
+    "id": 97,
+    "date": "2025-10-02",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 1357.13,
+    "note": ""
+  },
+  {
+    "id": 98,
+    "date": "2025-10-03",
+    "type": "income",
+    "category": "ค่าบริการ",
+    "amount": 1070.01,
+    "note": ""
+  },
+  {
+    "id": 99,
+    "date": "2025-10-06",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 3123.01,
+    "note": "ซื้อของเข้าร้าน"
+  },
+  {
+    "id": 100,
+    "date": "2025-10-07",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 4180.16,
+    "note": ""
+  },
+  {
+    "id": 101,
+    "date": "2025-10-15",
+    "type": "expense",
+    "category": "ต้นทุนสินค้า",
+    "amount": 9314.55,
+    "note": "ซื้อของเข้าร้าน"
+  },
+  {
+    "id": 102,
+    "date": "2025-10-19",
+    "type": "expense",
+    "category": "การตลาด",
+    "amount": 1961.52,
+    "note": ""
+  },
+  {
+    "id": 103,
+    "date": "2025-10-19",
+    "type": "expense",
+    "category": "การตลาด",
+    "amount": 752.71,
+    "note": "เคลียร์ยอด"
+  },
+  {
+    "id": 104,
+    "date": "2025-10-23",
+    "type": "expense",
+    "category": "ต้นทุนสินค้า",
+    "amount": 3221.4,
+    "note": ""
+  },
+  {
+    "id": 105,
+    "date": "2025-10-26",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 2821.48,
+    "note": ""
+  },
+  {
+    "id": 106,
+    "date": "2025-10-27",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 823.78,
+    "note": ""
+  },
+  {
+    "id": 107,
+    "date": "2025-10-29",
+    "type": "income",
+    "category": "ค่าบริการ",
+    "amount": 1551.51,
+    "note": ""
+  },
+  {
+    "id": 108,
+    "date": "2025-10-31",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 1291.79,
+    "note": "เคลียร์ยอด"
+  },
+  {
+    "id": 109,
+    "date": "2025-11-06",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 6723.13,
+    "note": ""
+  },
+  {
+    "id": 110,
+    "date": "2025-11-06",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 2880.5,
+    "note": ""
+  },
+  {
+    "id": 111,
+    "date": "2025-11-12",
+    "type": "expense",
+    "category": "ค่าเช่า",
+    "amount": 8000.0,
+    "note": ""
+  },
+  {
+    "id": 112,
+    "date": "2025-11-13",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 5658.17,
+    "note": ""
+  },
+  {
+    "id": 113,
+    "date": "2025-11-17",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 5908.1,
+    "note": "ลูกค้า VIP"
+  },
+  {
+    "id": 114,
+    "date": "2025-11-20",
+    "type": "expense",
+    "category": "ต้นทุนสินค้า",
+    "amount": 7899.24,
+    "note": ""
+  },
+  {
+    "id": 115,
+    "date": "2025-11-21",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 4908.67,
+    "note": "โปรโมชั่น"
+  },
+  {
+    "id": 116,
+    "date": "2025-11-23",
+    "type": "expense",
+    "category": "ค่าแรง",
+    "amount": 11757.49,
+    "note": ""
+  },
+  {
+    "id": 117,
+    "date": "2025-11-24",
+    "type": "expense",
+    "category": "ค่าเช่า",
+    "amount": 8000.0,
+    "note": ""
+  },
+  {
+    "id": 118,
+    "date": "2025-11-28",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 3955.83,
+    "note": ""
+  },
+  {
+    "id": 119,
+    "date": "2025-12-02",
+    "type": "expense",
+    "category": "ต้นทุนสินค้า",
+    "amount": 9803.96,
+    "note": "ลูกค้า VIP"
+  },
+  {
+    "id": 120,
+    "date": "2025-12-04",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 6611.74,
+    "note": ""
+  },
+  {
+    "id": 121,
+    "date": "2025-12-08",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 6177.41,
+    "note": ""
+  },
+  {
+    "id": 122,
+    "date": "2026-01-01",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 1500.0,
+    "note": ""
+  },
+  {
+    "id": 123,
+    "date": "2026-01-04",
+    "type": "income",
+    "category": "ค่าบริการ",
+    "amount": 3000.0,
+    "note": ""
+  },
+  {
+    "id": 124,
+    "date": "2026-01-05",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 500.0,
+    "note": ""
+  },
+  {
+    "id": 125,
+    "date": "2026-01-06",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 7520.78,
+    "note": "ลูกค้า VIP"
+  },
+  {
+    "id": 126,
+    "date": "2026-01-08",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 100.0,
+    "note": ""
+  },
+  {
+    "id": 127,
+    "date": "2026-01-08",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 100.0,
+    "note": ""
+  },
+  {
+    "id": 128,
+    "date": "2026-01-08",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 1368.57,
+    "note": ""
+  },
+  {
+    "id": 129,
+    "date": "2026-01-10",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 1800.0,
+    "note": ""
+  },
+  {
+    "id": 130,
+    "date": "2026-01-13",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 800.0,
+    "note": ""
+  },
+  {
+    "id": 131,
+    "date": "2026-01-13",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 400.0,
+    "note": ""
+  },
+  {
+    "id": 132,
+    "date": "2026-01-15",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 1400.0,
+    "note": ""
+  },
+  {
+    "id": 133,
+    "date": "2026-01-15",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 900.0,
+    "note": ""
+  },
+  {
+    "id": 134,
+    "date": "2026-01-17",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 1300.0,
+    "note": ""
+  },
+  {
+    "id": 135,
+    "date": "2026-01-17",
+    "type": "income",
+    "category": "ค่าบริการ",
+    "amount": 300.0,
+    "note": ""
+  },
+  {
+    "id": 136,
+    "date": "2026-01-18",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 1331.2,
+    "note": "โปรโมชั่น"
+  },
+  {
+    "id": 137,
+    "date": "2026-01-18",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 4626.29,
+    "note": ""
+  },
+  {
+    "id": 138,
+    "date": "2026-01-19",
+    "type": "income",
+    "category": "ค่าบริการ",
+    "amount": 2485.92,
+    "note": ""
+  },
+  {
+    "id": 139,
+    "date": "2026-01-22",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 300.0,
+    "note": ""
+  },
+  {
+    "id": 140,
+    "date": "2026-01-25",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 2000.0,
+    "note": ""
+  },
+  {
+    "id": 141,
+    "date": "2026-01-27",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 5503.77,
+    "note": ""
+  },
+  {
+    "id": 142,
+    "date": "2026-01-28",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 7363.27,
+    "note": ""
+  },
+  {
+    "id": 143,
+    "date": "2026-01-30",
+    "type": "expense",
+    "category": "ค่าเช่า",
+    "amount": 8000.0,
+    "note": "โปรโมชั่น"
+  },
+  {
+    "id": 144,
+    "date": "2026-01-31",
+    "type": "expense",
+    "category": "ต้นทุนสินค้า",
+    "amount": 9469.21,
+    "note": ""
+  },
+  {
+    "id": 145,
+    "date": "2026-02-01",
+    "type": "income",
+    "category": "ค่าบริการ",
+    "amount": 2891.19,
+    "note": "จ่ายบิล"
+  },
+  {
+    "id": 146,
+    "date": "2026-02-01",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 7664.6,
+    "note": ""
+  },
+  {
+    "id": 147,
+    "date": "2026-02-02",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 600.0,
+    "note": ""
+  },
+  {
+    "id": 148,
+    "date": "2026-02-03",
+    "type": "income",
+    "category": "รายได้อื่นๆ",
+    "amount": 1415.77,
+    "note": ""
+  },
+  {
+    "id": 149,
+    "date": "2026-02-04",
+    "type": "expense",
+    "category": "ค่าแรง",
+    "amount": 12580.57,
+    "note": ""
+  },
+  {
+    "id": 150,
+    "date": "2026-02-05",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 400.0,
+    "note": ""
+  },
+  {
+    "id": 151,
+    "date": "2026-02-05",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 5719.19,
+    "note": ""
+  },
+  {
+    "id": 152,
+    "date": "2026-02-06",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 100.0,
+    "note": ""
+  },
+  {
+    "id": 153,
+    "date": "2026-02-07",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 200.0,
+    "note": ""
+  },
+  {
+    "id": 154,
+    "date": "2026-02-07",
+    "type": "expense",
+    "category": "ต้นทุนสินค้า",
+    "amount": 12783.58,
+    "note": ""
+  },
+  {
+    "id": 155,
+    "date": "2026-02-08",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 2900.0,
+    "note": ""
+  },
+  {
+    "id": 156,
+    "date": "2026-02-09",
+    "type": "expense",
+    "category": "ค่าเช่า",
+    "amount": 8000.0,
+    "note": "ซื้อของเข้าร้าน"
+  },
+  {
+    "id": 157,
+    "date": "2026-02-11",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 4150.49,
+    "note": ""
+  },
+  {
+    "id": 158,
+    "date": "2026-02-12",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 300.0,
+    "note": ""
+  },
+  {
+    "id": 159,
+    "date": "2026-02-12",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 6649.71,
+    "note": ""
+  },
+  {
+    "id": 160,
+    "date": "2026-02-15",
+    "type": "expense",
+    "category": "ต้นทุนสินค้า",
+    "amount": 9014.5,
+    "note": ""
+  },
+  {
+    "id": 161,
+    "date": "2026-02-16",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 1031.01,
+    "note": ""
+  },
+  {
+    "id": 162,
+    "date": "2026-02-17",
+    "type": "expense",
+    "category": "ค่าแรง",
+    "amount": 14959.24,
+    "note": ""
+  },
+  {
+    "id": 163,
+    "date": "2026-02-23",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 400.0,
+    "note": ""
+  },
+  {
+    "id": 164,
+    "date": "2026-02-23",
+    "type": "income",
+    "category": "ค่าบริการ",
+    "amount": 900.0,
+    "note": ""
+  },
+  {
+    "id": 165,
+    "date": "2026-02-24",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 1400.0,
+    "note": ""
+  },
+  {
+    "id": 166,
+    "date": "2026-02-26",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 609.87,
+    "note": ""
+  },
+  {
+    "id": 167,
+    "date": "2026-02-27",
+    "type": "income",
+    "category": "ค่าบริการ",
+    "amount": 100.0,
+    "note": ""
+  },
+  {
+    "id": 168,
+    "date": "2026-02-28",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 1100.0,
+    "note": ""
+  },
+  {
+    "id": 169,
+    "date": "2026-03-01",
+    "type": "income",
+    "category": "ค่าบริการ",
+    "amount": 300.0,
+    "note": ""
+  },
+  {
+    "id": 170,
+    "date": "2026-03-02",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 100.0,
+    "note": ""
+  },
+  {
+    "id": 171,
+    "date": "2026-03-02",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 2331.5,
+    "note": ""
+  },
+  {
+    "id": 172,
+    "date": "2026-03-04",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 100.0,
+    "note": ""
+  },
+  {
+    "id": 173,
+    "date": "2026-03-04",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 100.0,
+    "note": ""
+  },
+  {
+    "id": 174,
+    "date": "2026-03-04",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 3397.6,
+    "note": ""
+  },
+  {
+    "id": 175,
+    "date": "2026-03-06",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 2300.0,
+    "note": ""
+  },
+  {
+    "id": 176,
+    "date": "2026-03-08",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 1300.0,
+    "note": ""
+  },
+  {
+    "id": 177,
+    "date": "2026-03-09",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 900.0,
+    "note": ""
+  },
+  {
+    "id": 178,
+    "date": "2026-03-12",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 5017.95,
+    "note": ""
+  },
+  {
+    "id": 179,
+    "date": "2026-03-13",
+    "type": "expense",
+    "category": "ค่าแรง",
+    "amount": 16751.62,
+    "note": "ลูกค้า VIP"
+  },
+  {
+    "id": 180,
+    "date": "2026-03-14",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 2000.0,
+    "note": ""
+  },
+  {
+    "id": 181,
+    "date": "2026-03-16",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 1772.18,
+    "note": ""
+  },
+  {
+    "id": 182,
+    "date": "2026-03-16",
+    "type": "income",
+    "category": "รายได้อื่นๆ",
+    "amount": 1482.7,
+    "note": ""
+  },
+  {
+    "id": 183,
+    "date": "2026-03-18",
+    "type": "income",
+    "category": "ค่าบริการ",
+    "amount": 2200.0,
+    "note": ""
+  },
+  {
+    "id": 184,
+    "date": "2026-03-19",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 1100.0,
+    "note": ""
+  },
+  {
+    "id": 185,
+    "date": "2026-03-19",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 1700.0,
+    "note": ""
+  },
+  {
+    "id": 186,
+    "date": "2026-03-19",
+    "type": "expense",
+    "category": "ต้นทุนสินค้า",
+    "amount": 23441.0,
+    "note": ""
+  },
+  {
+    "id": 187,
+    "date": "2026-03-20",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 400.0,
+    "note": ""
+  },
+  {
+    "id": 188,
+    "date": "2026-03-21",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 1100.0,
+    "note": ""
+  },
+  {
+    "id": 189,
+    "date": "2026-03-23",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 1200.0,
+    "note": ""
+  },
+  {
+    "id": 190,
+    "date": "2026-03-23",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 3411.0,
+    "note": ""
+  },
+  {
+    "id": 191,
+    "date": "2026-03-23",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 7027.42,
+    "note": ""
+  },
+  {
+    "id": 192,
+    "date": "2026-03-25",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 6093.91,
+    "note": ""
+  },
+  {
+    "id": 193,
+    "date": "2026-03-26",
+    "type": "expense",
+    "category": "ต้นทุนสินค้า",
+    "amount": 9446.35,
+    "note": ""
+  },
+  {
+    "id": 194,
+    "date": "2026-03-27",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 100.0,
+    "note": ""
+  },
+  {
+    "id": 195,
+    "date": "2026-03-28",
+    "type": "income",
+    "category": "ค่าบริการ",
+    "amount": 2086.27,
+    "note": ""
+  },
+  {
+    "id": 196,
+    "date": "2026-03-29",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 6560.21,
+    "note": "จ่ายบิล"
+  },
+  {
+    "id": 197,
+    "date": "2026-03-31",
+    "type": "income",
+    "category": "ขายสินค้า",
+    "amount": 502.77,
+    "note": ""
+  }
+]
